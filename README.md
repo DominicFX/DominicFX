@@ -1,124 +1,74 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/profile-header.png" alt="Dominic Müller – Ich baue Software, die man anfassen kann." width="100%">
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&text=DominicFX&fontSize=72&fontColor=00d4ff&fontAlignY=45&desc=automating%20the%20boring%20stuff&descAlignY=62&descSize=16&descColor=8b949e&animation=twinkling" />
+<p align="center">
+  <a href="https://dominicmoritz.com">Website</a> ·
+  <a href="https://dominicmoritz.com/projekte">Projekte</a> ·
+  <a href="https://dominicmoritz.com/stories">Stories</a> ·
+  <a href="https://de.linkedin.com/in/mueller-dominic">LinkedIn</a> ·
+  <a href="https://instagram.com/fxdomi">Instagram</a>
+</p>
 
-<br/>
+## Was ich mache
 
-<!-- Typing Animation -->
+Ich bin Dominic Müller und digitalisiere sowie automatisiere alles, was nicht bei drei auf dem Baum ist. Aus manuellen Abläufen werden nutzbare Webtools, Automationen und Software, die Arbeit abnehmen.
 
-<a href="https://github.com/DominicFX">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&multiline=false&width=600&lines=🤖+Automation+Engineer;🔁+n8n+Workflow+Wizard;⚡+Telegram+Bot+Builder;🚀+Building+things+that+run+themselves" alt="Typing SVG" />
-</a>
+Mein Fokus liegt nicht auf möglichst viel Technik. Ich will Systeme bauen, die verständlich bleiben, sich im Alltag benutzen lassen und früh genug als echte Demo funktionieren, um schlechte Ideen rechtzeitig zu erkennen.
 
-<br/><br/>
+- **Digitalisierung:** Manuelle Abläufe in klare digitale Systeme übersetzen.
+- **Automation:** Wiederkehrende Handgriffe reduzieren und Prozesse zuverlässig in Bewegung halten.
+- **Software zum Anfassen:** Ideen früh als funktionierende Oberfläche oder Prototyp testbar machen.
 
-[![GitHub](https://img.shields.io/badge/GitHub-DominicFX-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DominicFX)
-[![Profile Views](https://komarev.com/ghpvc/?username=DominicFX&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS)](https://github.com/DominicFX)
+## Projekte
 
-</div>
+### FullBodyMastery
+**Workflow Management System**
 
------
+Content, Kunden-Onboarding, laufende Betreuung, Projektsteuerung und Automationen in einem zusammenhängenden Workflow-System.
 
-## 🧠 Who am I?
+[Projekt ansehen](https://dominicmoritz.com/projekte/fullbodymastery) · [fullbodymastery.com](https://fullbodymastery.com)
 
-```yaml
-name: DominicFX
-focus: Automation & Bots
-philosophy: "I don't work hard. My automations do."
-currently_building:
-  - Telegram bots that actually do something useful
-  - n8n workflows that replace entire processes
-  - Tools that run themselves
-superpower: Turning repetitive problems into automated solutions
-```
+### Taskilla
+**Task Management App**
 
------
+Aufgabenmanagement mit einem bewusst hartnäckigen Force-System, Kalender, Kontakten, Push-Erinnerungen und Motivationsfunktionen.
 
-## ⚙️ Tech Stack
+[Projekt ansehen](https://dominicmoritz.com/projekte/taskilla) · [Taskilla öffnen](https://taskilla.dominicmoritz.com)
 
-### 🤖 Automation & Bots
+### DentalAutomate
+**Digitalisierung für Zahnarztpraxen**
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram_Bot_API-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
+Digitale und automatisierte Praxisprozesse mit Fokus auf nachvollziehbare Abläufe, Datenschutz, Zugriffe und Datenminimierung.
 
-### 🐍 Languages
+[Projekt ansehen](https://dominicmoritz.com/projekte/dentalautomate) · [dentalautomate.de](https://dentalautomate.de)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
+## Technischer Fokus
 
-### 🗄️ Databases & Container
+**Web & Logik**  
+HTML · CSS · JavaScript · Python · PostgreSQL
 
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+**Automation & Infrastruktur**  
+n8n · Cloudflare · GitHub · Jira · Telegram
 
-### 🌐 Web
+**Game Development**  
+Godot · GDScript
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## Wie ich arbeite
 
-### 🔧 DevOps & Tools
+Ich versuche zuerst zu verstehen, welcher Prozess überhaupt besser werden soll. Erst danach entscheide ich, welche Technik sinnvoll ist.
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+Versionierung gehört für mich genauso dazu wie frühe Prototypen. Je leichter sich eine Änderung testen und notfalls zurückdrehen lässt, desto mutiger kann ich Dinge verbessern. Automationen müssen außerdem nachvollziehbar bleiben. Eine Blackbox, die niemand mehr versteht, ist für mich keine gute Lösung.
 
------
+## Stories
 
-## 🚀 What I Build
+Auf meiner Website schreibe ich über Software, Automatisierung, digitale Werkzeuge und Dinge, die mir im Alltag dabei auffallen.
 
-> *Not the biggest repos. Just things that actually work — and keep working without me.*
+- [Mein Kopf ist kein Ticketsystem](https://dominicmoritz.com/stories/mein-kopf-ist-kein-ticketsystem)
+- [Warum ich keine Angst vor Änderungen habe](https://dominicmoritz.com/stories/warum-github-mehr-als-code-ablage-ist)
+- [Warum meine Automationen nicht in einer Blackbox enden](https://dominicmoritz.com/stories/warum-ich-n8n-fuer-automationen-mag)
+- [Warum ich gute Ideen so früh wie möglich kaputtmachen will](https://dominicmoritz.com/stories/warum-ich-software-zum-anfassen-baue)
 
-|Project        |What it does                                    |Tech                |
-|---------------|------------------------------------------------|--------------------|
-|🤖 Telegram Bot |Automated notifications & commands              |Telegram API, Python|
-|🔁 n8n Workflows|End-to-end process automation, zero manual steps|n8n, Webhooks, APIs |
+## Mehr
 
------
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=DominicFX&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=ffffff&rank_icon=github" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DominicFX&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=ffffff" />
-
-</div>
-
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DominicFX&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d4ff&ring=00d4ff&fire=ff6b35&currStreakLabel=00d4ff" />
-</div>
-
------
-
-## 💡 Philosophy
-
-```
-I don't work hard. My automations do.
-
-Every manual task is a bug waiting to be fixed.
-Every repeated click is a workflow waiting to be built.
-Every boring job is someone else's problem —
-  or better yet, a bot's.
-```
-
------
-
-## 🌊 Activity Graph
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DominicFX&bg_color=0d1117&color=00d4ff&line=00d4ff&point=ffffff&area=true&hide_border=true" />
-</div>
-
------
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=120&section=footer&animation=twinkling" />
-
-*“Work smarter. Then automate the smart part too.”*
-
-</div>
+GitHub zeigt nur einen Teil dessen, woran ich arbeite. Die ausführlicheren Projektbeschreibungen, Demos und Stories liegen auf [dominicmoritz.com](https://dominicmoritz.com).
