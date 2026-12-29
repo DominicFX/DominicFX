@@ -27,6 +27,17 @@
 
 **[▶ Jetzt ausprobieren](https://signal.dominicmoritz.com/importer/)** · **[Code ansehen](https://github.com/DominicFX/Signal-Chat-Importer)** · **[Mehr dazu auf meiner Website](https://dominicmoritz.com/projekte/signal-chat-importer)**
 
+<details>
+<summary><b>⬇️ Download</b> (GitHub oder GitLab wählen)</summary>
+<br>
+<p align="center">
+  <a href="https://github.com/DominicFX/Signal-Chat-Importer/archive/refs/heads/main.zip"><img src="./assets/download-github.svg" alt="Von GitHub laden" width="260"></a>
+  &nbsp;&nbsp;
+  <a href="https://gitlab.com/DominicFX/Signal-Chat-Importer/-/archive/main/Signal-Chat-Importer-main.zip"><img src="./assets/download-gitlab.svg" alt="Von GitLab laden" width="260"></a>
+</p>
+<p align="center"><sub>Du lädst den Quellcode als ZIP. Die Desktop-Version braucht Node.js 22 oder neuer. Ohne Installation geht es direkt im Browser.</sub></p>
+</details>
+
 <sub>Unterstützt WhatsApp-Exporte vom iPhone und Telegram Desktop. Zum Einspielen ersetzt Signal normalerweise den bisherigen Stand auf dem Gerät. Inoffiziell, keine Verbindung zu Signal, Meta oder Telegram.</sub>
 
 ## Weitere Projekte
