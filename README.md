@@ -7,7 +7,7 @@
   <a href="https://dominicmoritz.com/projekte">Projekte</a> ·
   <a href="https://dominicmoritz.com/stories">Stories</a> ·
   <a href="https://de.linkedin.com/in/mueller-dominic">LinkedIn</a> ·
-  <a href="https://instagram.com/fxdomi">Instagram</a>
+  <a href="https://threema.id/A4FS485X?text=">Threema</a>
 </p>
 
 ## 💬 Signal Chat Importer
@@ -98,4 +98,10 @@ Meine Gedanken und Meinungen zu Themen des heutigen digitalen Zeitalters.
 
 ## Kontakt
 
-Du hast einen Ablauf, der unnötig nervt? Schreib mir über [LinkedIn](https://de.linkedin.com/in/mueller-dominic) oder [Instagram](https://instagram.com/fxdomi).
+Du hast einen Ablauf, der unnötig nervt? Schreib mir.
+
+<p>
+  <a href="https://threema.id/A4FS485X?text="><img src="./assets/threema-button.svg" alt="Auf Threema schreiben" width="300"></a>
+</p>
+
+Meine Threema-ID ist **A4FS485X**. Alternativ findest du mich auf [LinkedIn](https://de.linkedin.com/in/mueller-dominic).
