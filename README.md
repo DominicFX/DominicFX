@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.png" alt="Dominic Müller – Ich baue Software, die man anfassen kann." width="100%">
+  <img src="./assets/profile-header.png" alt="Dominic Müller – Ich baue Software, die Arbeit abnimmt." width="100%">
 </p>
 
 <p align="center">
@@ -10,65 +10,81 @@
   <a href="https://instagram.com/fxdomi">Instagram</a>
 </p>
 
-## Was ich mache
+## 💬 Signal Chat Importer
 
-Ich bin Dominic Müller und digitalisiere sowie automatisiere alles, was nicht bei drei auf dem Baum ist. Aus manuellen Abläufen werden nutzbare Webtools, Automationen und Software, die Arbeit abnehmen.
+<p align="center">
+  <a href="https://signal.dominicmoritz.com/importer/">
+    <img src="./assets/signal-chat-importer.png" alt="Signal Chat Importer: Wechsle zu Signal und nimm deine Chats mit." width="100%">
+  </a>
+</p>
 
-Mein Fokus liegt nicht auf möglichst viel Technik. Ich will Systeme bauen, die verständlich bleiben, sich im Alltag benutzen lassen und früh genug als echte Demo funktionieren, um schlechte Ideen rechtzeitig zu erkennen.
+**Wechsle zu Signal, ohne auf deine alten Chats zu verzichten.** Mit meinem Werkzeug holst du deine Unterhaltungen aus WhatsApp oder Telegram ganz einfach zu Signal.
 
-- **Digitalisierung:** Manuelle Abläufe in klare digitale Systeme übersetzen.
-- **Automation:** Wiederkehrende Handgriffe reduzieren und Prozesse zuverlässig in Bewegung halten.
-- **Software zum Anfassen:** Ideen früh als funktionierende Oberfläche oder Prototyp testbar machen.
+- 📸 **Alles Wichtige kommt mit:** Nachrichten, Fotos, Videos, Sprachnachrichten und Gruppen
+- 🔒 **Deine Chats bleiben deine:** alles passiert auf deinem Gerät, nichts wird hochgeladen
+- ✨ **Ohne Installation:** einfach im Browser öffnen
+- 💙 **Kostenlos und offen:** der ganze Code liegt hier auf GitHub
 
-## Projekte
+**[▶ Jetzt ausprobieren](https://signal.dominicmoritz.com/importer/)** · **[Code ansehen](https://github.com/DominicFX/Signal-Chat-Importer)** · **[Mehr dazu auf meiner Website](https://dominicmoritz.com/projekte/signal-chat-importer)**
 
-### FullBodyMastery
+<sub>Unterstützt WhatsApp-Exporte vom iPhone und Telegram Desktop. Zum Einspielen ersetzt Signal normalerweise den bisherigen Stand auf dem Gerät. Inoffiziell, keine Verbindung zu Signal, Meta oder Telegram.</sub>
+
+## Weitere Projekte
+
+### 🏋️ FullBodyMastery
 **Workflow Management System**
 
-Content, Kunden-Onboarding, laufende Betreuung, Projektsteuerung und Automationen in einem zusammenhängenden Workflow-System.
+Workflow-Management-System für Content und Kundenprozesse. Dazu kommen Projektsteuerung und wiederkehrende interne Abläufe.
 
 [Projekt ansehen](https://dominicmoritz.com/projekte/fullbodymastery) · [fullbodymastery.com](https://fullbodymastery.com)
 
-### Taskilla
+### 🦖 Taskilla
 **Task Management App**
 
-Aufgabenmanagement mit einem bewusst hartnäckigen Force-System, Kalender, Kontakten, Push-Erinnerungen und Motivationsfunktionen.
+Aufgabenmanagement-App mit bewusst hartnäckigem Force-System. Dazu kommen Kalender, Kontakte, Push-Erinnerungen und Motivationsfunktionen.
 
 [Projekt ansehen](https://dominicmoritz.com/projekte/taskilla) · [Taskilla öffnen](https://taskilla.dominicmoritz.com)
 
-### DentalAutomate
+### 🦷 DentalAutomate
 **Digitalisierung für Zahnarztpraxen**
 
-Digitale und automatisierte Praxisprozesse mit Fokus auf nachvollziehbare Abläufe, Datenschutz, Zugriffe und Datenminimierung.
+Digitalisierung und Automation für Zahnarztpraxen. Prozesse werden dort digital abgebildet, wo es datenschutzgerecht und technisch sinnvoll ist.
 
 [Projekt ansehen](https://dominicmoritz.com/projekte/dentalautomate) · [dentalautomate.de](https://dentalautomate.de)
 
-## Technischer Fokus
+### 🍌 Doclaw
+**Persönlicher KI-Assistent**
 
-**Web & Logik**  
-HTML · CSS · JavaScript · Python · PostgreSQL
+Mein persönlicher KI-Assistent. Er läuft rund um die Uhr auf eigener Hardware bei mir zu Hause, plant meinen Alltag und schreibt mir über Telegram.
 
-**Automation & Infrastruktur**  
-n8n · Cloudflare · GitHub · Jira · Telegram
-
-**Game Development**  
-Godot · GDScript
+[Projekt ansehen](https://dominicmoritz.com/projekte/doclaw)
 
 ## Wie ich arbeite
 
-Ich versuche zuerst zu verstehen, welcher Prozess überhaupt besser werden soll. Erst danach entscheide ich, welche Technik sinnvoll ist.
+**Erst verstehen. Dann bauen.**
 
-Versionierung gehört für mich genauso dazu wie frühe Prototypen. Je leichter sich eine Änderung testen und notfalls zurückdrehen lässt, desto mutiger kann ich Dinge verbessern. Automationen müssen außerdem nachvollziehbar bleiben. Eine Blackbox, die niemand mehr versteht, ist für mich keine gute Lösung.
+- **Prozesse verstehen:** Ich schaue zuerst auf den Ablauf. Wo wird doppelt gearbeitet, nachgefragt oder unnötig gewartet?
+- **Software bauen:** Aus dem Problem wird ein Tool, eine Oberfläche oder ein System, das man früh ausprobieren kann.
+- **Automation einsetzen:** Wiederkehrende Schritte automatisiere ich dort, wo sie zuverlässig Zeit und Aufmerksamkeit sparen.
+
+## Technischer Fokus
+
+**Programmiersprachen**  
+HTML · CSS · JavaScript · Python · PostgreSQL · GDScript
+
+**Tools**  
+Cloudflare · n8n · Jira · GitHub · Telegram · Godot
 
 ## Stories
 
-Auf meiner Website schreibe ich über Software, Automatisierung, digitale Werkzeuge und Dinge, die mir im Alltag dabei auffallen.
+Meine Gedanken und Meinungen zu Themen des heutigen digitalen Zeitalters.
 
 - [Mein Kopf ist kein Ticketsystem](https://dominicmoritz.com/stories/mein-kopf-ist-kein-ticketsystem)
-- [Warum ich keine Angst vor Änderungen habe](https://dominicmoritz.com/stories/warum-github-mehr-als-code-ablage-ist)
-- [Warum meine Automationen nicht in einer Blackbox enden](https://dominicmoritz.com/stories/warum-ich-n8n-fuer-automationen-mag)
-- [Warum ich gute Ideen so früh wie möglich kaputtmachen will](https://dominicmoritz.com/stories/warum-ich-software-zum-anfassen-baue)
+- [Kaputt. Neu gekauft. Wieder kaputt.](https://dominicmoritz.com/stories/kaputt-neu-gekauft-wieder-kaputt)
+- [Wenn Spielen plötzlich zur Arbeit wird](https://dominicmoritz.com/stories/wenn-spielen-zur-arbeit-wird)
 
-## Mehr
+[Alle Stories ansehen](https://dominicmoritz.com/stories)
 
-GitHub zeigt nur einen Teil dessen, woran ich arbeite. Die ausführlicheren Projektbeschreibungen, Demos und Stories liegen auf [dominicmoritz.com](https://dominicmoritz.com).
+## Kontakt
+
+Du hast einen Ablauf, der unnötig nervt? Schreib mir über [LinkedIn](https://de.linkedin.com/in/mueller-dominic) oder [Instagram](https://instagram.com/fxdomi).
